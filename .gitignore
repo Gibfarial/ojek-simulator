@@ -1,0 +1,21 @@
+# Roblox Studio
+*.rbxl
+*.rbxm
+*.rbxlx
+
+# Rojo
+build/
+*.project.json.bak
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Lainnya
+*.log
